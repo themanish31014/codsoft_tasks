@@ -1,0 +1,39 @@
+/* Reset and Base Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Arial', sans-serif; color: #333; line-height: 1.5; }
+
+/* Navigation/Header */
+header { background-color: #ffffff; padding: 1.5rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+.logo { font-size: 1.8rem; font-weight: bold; color: #4361ee; }
+nav ul { list-style: none; display: flex; gap: 2rem; }
+nav a { text-decoration: none; color: #333; font-weight: 500; transition: color 0.3s; }
+nav a:hover { color: #4361ee; }
+.cta-btn { background-color: #4361ee; color: white; padding: 0.6rem 1.5rem; text-decoration: none; border-radius: 4px; font-weight: bold; transition: background 0.3s; }
+.cta-btn:hover { background-color: #3a0ca3; }
+.hero-btn { font-size: 1.2rem; padding: 0.8rem 2rem; }
+
+/* Hero Section */
+.hero { display: flex; align-items: center; justify-content: space-between; padding: 5rem 5%; background-color: #f8f9fa; flex-wrap: wrap; }
+.hero-text { flex: 1; min-width: 300px; padding-right: 2rem; }
+.hero-text h1 { font-size: 3rem; margin-bottom: 1rem; color: #14213d; }
+.hero-text p { font-size: 1.2rem; margin-bottom: 2rem; color: #555; }
+.hero-image { flex: 1; min-width: 300px; text-align: center; }
+.hero-image img { max-width: 100%; border-radius: 10px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+/* Features Section */
+.features { padding: 5rem 5%; text-align: center; background-color: #ffffff; }
+.features h2 { font-size: 2.5rem; margin-bottom: 3rem; color: #14213d; }
+.feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+.feature-box { background: #f8f9fa; padding: 2.5rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: transform 0.3s; }
+.feature-box:hover { transform: translateY(-10px); }
+.feature-box h3 { font-size: 1.5rem; margin-bottom: 1rem; color: #4361ee; }
+
+/* Footer */
+footer { background-color: #14213d; color: #ffffff; text-align: center; padding: 2rem; }
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .hero { flex-direction: column; text-align: center; }
+    .hero-text { padding-right: 0; margin-bottom: 2rem; }
+    nav ul { display: none; } /* Simplification for mobile view */
+}
